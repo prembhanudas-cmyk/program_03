@@ -42,13 +42,13 @@ class EdRow extends React.Component {
 export default EdTable;
 //npx create-react-app program3
 //cd program3
-program3/
-└── src/
-    ├── ResumeCreate/
-    │   ├── Education.js
-    │   ├── Resume_Header.js
-    │   └── Resume_Person_Info.js
-    ├── App.js
-    ├── App.css
-    └── index.js
+// program3/
+// └── src/
+//     ├── ResumeCreate/
+//     │   ├── Education.js
+//     │   ├── Resume_Header.js
+//     │   └── Resume_Person_Info.js
+//     ├── App.js
+//     ├── App.css
+//     └── index.js
 //npm start(final command)
